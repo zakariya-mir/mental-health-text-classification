@@ -1,4 +1,3 @@
-# mental-health-text-classification
 Multiclass mental health text classification using NLP, TF-IDF and optimised machine learning models in Python.
 :::writing{variant="document" id="58323"}
 # Mental Health Text Classification
@@ -40,4 +39,4 @@ This project is intended for educational and analytical purposes, not clinical d
 
 ## Dataset
 The notebook requires the original mental health text classification CSV dataset, which is not included in this repository.
-:::Z
+
